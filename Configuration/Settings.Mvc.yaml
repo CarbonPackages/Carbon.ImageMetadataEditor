@@ -1,0 +1,19 @@
+Neos:
+  Flow:
+    security:
+      authentication:
+        providers:
+          'Neos.Neos:Backend':
+            requestPatterns:
+              'Carbon.ImageMetadataEditor:Endpoints':
+                pattern: ControllerObjectName
+                patternOptions:
+                  controllerObjectNamePattern: Carbon\ImageMetadataEditor\Controller\.*
+    mvc:
+      routes:
+        'Carbon.ImageMetadataEditor:Endpoints':
+          position: 'before Neos.Neos'
+          providerFactory: Neos\Flow\Mvc\Routing\AttributeRoutesProviderFactory
+          providerOptions:
+            classNames:
+              - Carbon\ImageMetadataEditor\Controller\*Controller

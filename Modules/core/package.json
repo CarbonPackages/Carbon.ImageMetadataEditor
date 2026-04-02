@@ -1,0 +1,9 @@
+{
+    "name": "@carbon/imagemetadataeditor-core",
+    "license": "GPL-3.0",
+    "main": "./src/index.ts",
+    "version": "1.0.0",
+    "dependencies": {
+        "typesafe-actions": "~5.1.0"
+    }
+}

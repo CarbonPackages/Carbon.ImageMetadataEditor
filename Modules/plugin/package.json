@@ -1,0 +1,13 @@
+{
+    "name": "@carbon/imagemetadataeditor-plugin",
+    "license": "GPL-3.0",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "node esbuild.js",
+        "watch": "node esbuild.js --watch"
+    },
+    "dependencies": {
+        "@carbon/imagemetadataeditor-core": "workspace:*",
+        "@neos-project/neos-ui-extensibility": "~9.1.4"
+    }
+}

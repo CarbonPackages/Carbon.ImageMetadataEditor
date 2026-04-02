@@ -1,0 +1,14 @@
+
+privilegeTargets:
+  'Neos\Flow\Security\Authorization\Privilege\Method\MethodPrivilege':
+
+    'Carbon.ImageMetadataEditor:Endpoints':
+      matcher: 'method(Carbon\ImageMetadataEditor\Controller\.*Controller->.*Action())'
+
+roles:
+
+    'Neos.Neos:AbstractEditor':
+      privileges:
+        -
+          privilegeTarget: 'Carbon.ImageMetadataEditor:Endpoints'
+          permission: GRANT

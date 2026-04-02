@@ -1,0 +1,21 @@
+{
+  "name": "@carbon/imagemetadataeditor",
+  "private": true,
+  "scripts": {
+    "lint": "tsc --noemit",
+    "build": "pnpm --filter=@carbon/imagemetadataeditor-plugin run build"
+  },
+  "dependencies": {
+    "@carbon/imagemetadataeditor-plugin": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.3",
+    "@types/react-dom": "^17.0.3",
+    "esbuild": "~0.27.0",
+    "typescript": "~4.9.0"
+  },
+  "resolutions": {
+    "@types/react": "^17.0.3"
+  },
+  "packageManager": "pnpm@10.32.1"
+}

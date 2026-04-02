@@ -1,0 +1,16 @@
+Neos:
+  Neos:
+    Ui:
+      resources:
+        javascript:
+          '@carbon/imagemetadataeditor':
+            resource: 'resource://Carbon.ImageMetadataEditor/Public/JavaScript/Plugin.js'
+        stylesheets:
+          '@carbon/imagemetadataeditor':
+            resource: 'resource://Carbon.ImageMetadataEditor/Public/JavaScript/Plugin.css'
+
+    userInterface:
+      inspector:
+        dataTypes:
+          Neos\Media\Domain\Model\ImageInterface:
+            editor: Carbon.ImageMetadataEditor/Inspector/Editors/ImageMetadataEditor
