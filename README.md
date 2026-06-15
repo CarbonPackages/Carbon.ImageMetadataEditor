@@ -1,3 +1,1 @@
-
 # Carbon.ImageMetadataEditor
-
