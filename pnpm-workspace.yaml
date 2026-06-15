@@ -1,2 +1,4 @@
 packages:
-  - "Modules/*"
+  - 'Modules/*'
+allowBuilds:
+  esbuild: true
