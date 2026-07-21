@@ -11,6 +11,7 @@ final readonly class ImageMetadata
     public function __construct(
         public ?string $caption,
         public ?string $copyrightNotice,
+        public ?string $alternateText,
     ) {
     }
 
@@ -20,6 +21,7 @@ final readonly class ImageMetadata
         return new self(
             caption: $array['caption'] ?? null,
             copyrightNotice: $array['copyrightNotice'] ?? null,
+            alternateText: $array['alternateText'] ?? null,
         );
     }
 }
