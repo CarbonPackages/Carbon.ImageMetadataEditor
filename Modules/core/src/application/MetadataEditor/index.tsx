@@ -8,7 +8,7 @@ import classnames from 'classnames';
 export function MetadataEditor(props: {imageMetadata?: IImageMetadata, patchImageMetadata: (IImageMetadata) => void, isLoading: boolean}) {
     const [imageMetadataPatch, setImageMetadataPatch] = React.useState(null);
 
-    const isDirty = React.useMemo(() => imageMetadataPatch?.caption || imageMetadataPatch?.copyrightNotice || imageMetadataPatch?.alternateText, [imageMetadataPatch]);
+    const isDirty = React.useMemo(() => imageMetadataPatch?.caption || imageMetadataPatch?.copyrightNotice, [imageMetadataPatch]);
 
     const apply = React.useCallback(() => {
         setImageMetadataPatch(null);
@@ -42,17 +42,6 @@ export function MetadataEditor(props: {imageMetadata?: IImageMetadata, patchImag
                         value={imageMetadataPatch?.copyrightNotice ?? props.imageMetadata?.copyrightNotice ?? ''}
                         onChange={(copyrightNotice) => setImageMetadataPatch((patch) => ({...patch, copyrightNotice}))}
                         placeholder={translate('x:x:x', 'Enter image copyright')}
-                    />
-                </dd>
-
-                <dt className={style.propertyLabel}>{translate('x:x:x', 'Alternate text')}</dt>
-                <dd className={style.propertyValue}>
-                    <TextInput
-                        disabled={props.isLoading}
-                        className={classnames({[style.highlightInput]: !!imageMetadataPatch?.alternateText})}
-                        value={imageMetadataPatch?.alternateText ?? props.imageMetadata?.alternateText ?? ''}
-                        onChange={(alternateText) => setImageMetadataPatch((patch) => ({...patch, alternateText}))}
-                        placeholder={translate('x:x:x', 'Enter image alt')}
                     />
                 </dd>
             </dl>

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Carbon\ImageMetadataEditor\Controller;
 
-use Carbon\ImageMetadataEditor\AlternateText\AlternateTextImageTrait;
 use Carbon\ImageMetadataEditor\ImageMetadata;
 use GuzzleHttp\Psr7\Response;
 use Neos\Flow\Annotations as Flow;
@@ -32,7 +31,6 @@ class ImageMetadataController extends ActionController
                     'success' => new ImageMetadata(
                         caption: $image->getCaption(),
                         copyrightNotice: $image->getCopyrightNotice(),
-                        alternateText: $image->getAlternateText(),
                     ),
                 ],
                 JSON_THROW_ON_ERROR
@@ -59,10 +57,6 @@ class ImageMetadataController extends ActionController
             $image->setCopyrightNotice($patches->copyrightNotice);
         }
 
-        if ($patches->alternateText !== null) {
-            $image->setAlternateText($patches->alternateText);
-        }
-
         $this->persistenceManager->update($image);
 
         return new Response(
@@ -77,7 +71,7 @@ class ImageMetadataController extends ActionController
     }
 
     /**
-     * @return ImageInterface&Asset&AlternateTextImageTrait
+     * @return ImageInterface&Asset
      */
     public function resolveImage(ImageIdAndType $imageIdAndType): ImageInterface&Asset
     {
@@ -86,10 +80,7 @@ class ImageMetadataController extends ActionController
             throw new \RuntimeException(sprintf('Expected id %s and type %s to resolve to an asset based image got %s', $imageIdAndType->id, $imageIdAndType->type, get_debug_type($image)), 1774989190);
         }
 
-        if (!in_array(AlternateTextImageTrait::class, class_uses($image), true)) {
-            throw new \RuntimeException(sprintf('Fatal: ImageInterface must be expected via AOP to include trait %s', AlternateTextImageTrait::class), 1774989360);
-        }
-        /** @var ImageInterface&Asset&AlternateTextImageTrait $image */
+        /** @var ImageInterface&Asset $image */
         return $image;
     }
 }
