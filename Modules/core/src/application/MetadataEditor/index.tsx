@@ -21,8 +21,14 @@ export function MetadataEditor(props: {imageMetadata?: IImageMetadata, patchImag
 
     return (
         <details className={style.details}>
-            <summary>{translate('Carbon.ImageMetadataEditor:Main:imageMetadata', 'Image metadata')} {props.isLoading ? (<Icon className={style.spinner} icon="spinner" spin />) : ""}</summary>
-            <dl className={style.infoView}>
+            <summary className={style.summary}>{translate('Carbon.ImageMetadataEditor:Main:imageMetadata', 'Image metadata')} {props.isLoading ? (<Icon className={style.spinner} icon="spinner" spin />) : ""}</summary>
+
+            <div className={style.infoBox}>
+                <Icon icon="lightbulb" padded="right"/>
+                {translate('Carbon.ImageMetadataEditor:Main:globalMetadataInfo', 'The image metadata is global.')}
+            </div>
+
+            <dl className={style.metadataContainer}>
                 <dt className={style.propertyLabel}>{translate('Carbon.ImageMetadataEditor:Main:caption', 'Caption')}</dt>
                 <dd className={style.propertyValue}>
                     <TextInput

@@ -23,6 +23,9 @@
       <trans-unit id="apply" xml:space="preserve">
         <source>Apply</source>
       </trans-unit>
+      <trans-unit id="globalMetadataInfo" xml:space="preserve">
+        <source>The image metadata is global</source>
+      </trans-unit>
     </body>
   </file>
 </xliff>

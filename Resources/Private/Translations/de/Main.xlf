@@ -30,6 +30,10 @@
         <source>Apply</source>
         <target xml:lang="de" state="translated">Übernehmen</target>
       </trans-unit>
+      <trans-unit id="globalMetadataInfo" xml:space="preserve">
+        <source>The image metadata is global</source>
+        <target xml:lang="de" state="translated">Die Bild Metadaten sind global</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

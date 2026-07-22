@@ -1,4 +1,4 @@
-.infoView {
+.metadataContainer {
     --space-between: 10px;
 
     user-select: none;
@@ -21,7 +21,7 @@
     margin: 0;
     padding: var(--space-between) 0 2px;
     font-size: var(--fontSize-Small);
-    color: var(--colors-ContrastBright);
+    color: var(--colors-ContrastBrightest);
 
     &:first-child {
         padding-top: 0;
@@ -86,7 +86,8 @@
 }
 
 .summary {
-    display: flex;
+    user-select: none;
+    cursor: pointer;
 }
 
 .spinner {
@@ -104,5 +105,11 @@
             margin-left: 4px;
         }
     }
+}
+
+.infoBox {
+    margin-top: 10px;
+    background: var(--colors-ContrastDarkest);
+    padding: 10px;
 }
 
