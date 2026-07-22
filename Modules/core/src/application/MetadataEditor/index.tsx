@@ -21,34 +21,34 @@ export function MetadataEditor(props: {imageMetadata?: IImageMetadata, patchImag
 
     return (
         <details className={style.details}>
-            <summary>{translate('x:x:x', 'Image metadata')} {props.isLoading ? (<Icon className={style.spinner} icon="spinner" spin />) : ""}</summary>
+            <summary>{translate('Carbon.ImageMetadataEditor:Main:imageMetadata', 'Image metadata')} {props.isLoading ? (<Icon className={style.spinner} icon="spinner" spin />) : ""}</summary>
             <dl className={style.infoView}>
-                <dt className={style.propertyLabel}>{translate('x:x:x', 'Caption')}</dt>
+                <dt className={style.propertyLabel}>{translate('Carbon.ImageMetadataEditor:Main:caption', 'Caption')}</dt>
                 <dd className={style.propertyValue}>
                     <TextInput
                         disabled={props.isLoading}
                         className={classnames({[style.highlightInput]: !!imageMetadataPatch?.caption})}
                         value={imageMetadataPatch?.caption ?? props.imageMetadata?.caption ?? ''}
                         onChange={(caption) => setImageMetadataPatch((patch) => ({...patch, caption}))}
-                        placeholder={translate('x:x:x', 'Enter image caption')}
+                        placeholder={translate('Carbon.ImageMetadataEditor:Main:setCaption', 'Enter caption')}
                     />
                 </dd>
 
-                <dt className={style.propertyLabel}>{translate('x:x:x', 'Copyright notice')}</dt>
+                <dt className={style.propertyLabel}>{translate('Carbon.ImageMetadataEditor:Main:copyright', 'Copyright notice')}</dt>
                 <dd className={style.propertyValue}>
                     <TextInput
                         disabled={props.isLoading}
                         className={classnames({[style.highlightInput]: !!imageMetadataPatch?.copyrightNotice})}
                         value={imageMetadataPatch?.copyrightNotice ?? props.imageMetadata?.copyrightNotice ?? ''}
                         onChange={(copyrightNotice) => setImageMetadataPatch((patch) => ({...patch, copyrightNotice}))}
-                        placeholder={translate('x:x:x', 'Enter image copyright')}
+                        placeholder={translate('Carbon.ImageMetadataEditor:Main:setCopyright', 'Enter copyright notice')}
                     />
                 </dd>
             </dl>
 
             <div className={style.actions}>
-                <Button disabled={!isDirty || props.isLoading} className={style.discardButton} onClick={discard}>{translate('x:x:x', 'Discard')}</Button>
-                <Button disabled={!isDirty || props.isLoading} className={style.applyButton} onClick={apply}>{translate('x:x:x', 'Apply')}</Button>
+                <Button disabled={!isDirty || props.isLoading} className={style.discardButton} onClick={discard}>{translate('Carbon.ImageMetadataEditor:Main:discard', 'Discard')}</Button>
+                <Button disabled={!isDirty || props.isLoading} className={style.applyButton} onClick={apply}>{translate('Carbon.ImageMetadataEditor:Main:apply', 'Apply')}</Button>
             </div>
         </details>
     );

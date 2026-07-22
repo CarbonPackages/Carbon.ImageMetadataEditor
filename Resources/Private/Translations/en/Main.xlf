@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="" product-name="Carbon.ImageMetadataEditor" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="imageMetadata" xml:space="preserve">
+        <source>Image metadata</source>
+      </trans-unit>
+      <trans-unit id="caption" xml:space="preserve">
+        <source>Caption</source>
+      </trans-unit>
+      <trans-unit id="setCaption" xml:space="preserve">
+        <source>Enter caption</source>
+      </trans-unit>
+      <trans-unit id="copyright" xml:space="preserve">
+        <source>Copyright notice</source>
+      </trans-unit>
+      <trans-unit id="setCopyright" xml:space="preserve">
+        <source>Enter copyright notice</source>
+      </trans-unit>
+      <trans-unit id="discard" xml:space="preserve">
+        <source>Discard</source>
+      </trans-unit>
+      <trans-unit id="apply" xml:space="preserve">
+        <source>Apply</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

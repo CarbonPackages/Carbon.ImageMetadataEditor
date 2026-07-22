@@ -14,3 +14,8 @@ Neos:
         dataTypes:
           Neos\Media\Domain\Model\ImageInterface:
             editor: Carbon.ImageMetadataEditor/Inspector/Editors/ImageMetadataEditor
+
+      translation:
+        autoInclude:
+          'Carbon.ImageMetadataEditor':
+            - Main

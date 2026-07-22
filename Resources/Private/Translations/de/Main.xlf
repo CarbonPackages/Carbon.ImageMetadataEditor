@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="" product-name="Carbon.ImageMetadataEditor" source-language="en" datatype="plaintext" target-language="de">
+    <body>
+      <trans-unit id="imageMetadata" xml:space="preserve">
+        <source>Image metadata</source>
+        <target xml:lang="de" state="translated">Bild Metadaten</target>
+      </trans-unit>
+      <trans-unit id="caption" xml:space="preserve">
+        <source>Caption</source>
+        <target xml:lang="de" state="translated">Beschriftung</target>
+      </trans-unit>
+      <trans-unit id="setCaption" xml:space="preserve">
+        <source>Enter image caption</source>
+        <target xml:lang="de" state="translated">Beschriftung eingeben</target>
+      </trans-unit>
+      <trans-unit id="copyright" xml:space="preserve">
+        <source>Copyright notice</source>
+        <target xml:lang="de" state="translated">Urheberrechtshinweis</target>
+      </trans-unit>
+      <trans-unit id="setCopyright" xml:space="preserve">
+        <source>Enter copyright notice</source>
+        <target xml:lang="de" state="translated">Urheberrechtshinweis eingeben</target>
+      </trans-unit>
+      <trans-unit id="discard" xml:space="preserve">
+        <source>Discard</source>
+        <target xml:lang="de" state="translated">Verwerfen</target>
+      </trans-unit>
+      <trans-unit id="apply" xml:space="preserve">
+        <source>Apply</source>
+        <target xml:lang="de" state="translated">Übernehmen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
